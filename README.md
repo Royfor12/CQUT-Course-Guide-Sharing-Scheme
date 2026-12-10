@@ -1,9 +1,12 @@
 > [!NOTE]
-> 协作者于 11 月 27 日对本仓库进行了大幅重整，主要改动包括移除过时、重复和意义不明的内容。目前仓库体积约为 900MB+（重整前约 7GB+）
 >
-> 由于本仓库 Owner 似乎不是很活跃，加之目前只有少部分人有外部协作权限权限。今后各协作者将不再处理本仓库的任何 Issue 与 Pull Request，若要上传新内容，请移步至 [Archive-Program](https://github.com/CQUT-OpenProject/Archive-Program)。
+> 由于本仓库 Owner 似乎不是很活跃，加之目前只有少部分人有外部协作权限权限。今后各协作者将不再处理本仓库的任何 Issue 与 Pull Request，若要上传新内容，请移步至 [Archive-Program](https://github.com/CQUT-OpenProject/Archive-Program)。「CQUT-OpenProject」是致力于收集和维护本校开源项目的非官方、非盈利组织，创建此组织的目的是归纳整理衍生仓库、便于未来能够有人接手这些事务。本仓库各协作者现如今即将毕业，若有意接手管理权限，欢迎[进群咨询](https://qm.qq.com/q/vY8CDKyklG)。
 >
-> 「CQUT-OpenProject」是致力于收集和维护本校开源项目的非官方、非盈利组织，创建此组织的目的是归纳整理衍生仓库、便于未来能够有人接手这些事务。本仓库各协作者现如今即将毕业，若有意接手管理权限，欢迎[进群咨询](https://qm.qq.com/q/vY8CDKyklG)。
+> 【2026/11/27】协作者于 11 月 27 日对本仓库进行了大幅重整，主要改动包括移除过时、重复和意义不明的内容。目前仓库体积约为 900MB+（重整前约 7GB+）。若有误删情况，可于 Archive-Program 重新上传。
+>
+> 【2026/12/08】组织已有继任 Owner，但本群并不仅用作组织管理。如果你对开源社区、Coding 或相关话题感兴趣，不论你是什么专业、年级，都可以来水群。
+>
+> 【2026/12/10】本仓库 Pages 已失效，协作者无重启权限。若有需求，可访问 <https://cqut-openproject.github.io/Archive-Program/>（注意，此站点无加速功能，需自行优化网络环境）
 
 ## 📁 课程目录结构
 
